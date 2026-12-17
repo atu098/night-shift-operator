@@ -1,0 +1,7 @@
+# night-shift-operator
+
+[![make.fun · u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/atu098/night-shift-operator/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/atu098/night-shift-operator/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+
+A retro-futuristic mission patch drawn by a pure-stdlib Python program: a cream-domed robot operator with glowing cyan eyes, crescent moon, ringed planet and an amber orbit swoosh, lettered NIGHT SHIFT / OPERATOR in the patch band with a 03:00 hour plate. Running `python3 main.py` writes a 1024x1024 PNG to `/output/entry.png`. Verified locally: valid PNG signature and IHDR, 1024x1024, about 33 KB, well under the 1 MiB gate limit, no image library used.
